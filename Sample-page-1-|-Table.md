@@ -1,4 +1,4 @@
-#Home
+[Home](Home)
 # Title 1
 ## Sub Title 
 
