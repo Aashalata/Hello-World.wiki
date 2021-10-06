@@ -1,3 +1,5 @@
 Welcome to the Hello-World wiki!
 
-[Table](https://github.com/Aashalata/Hello-World/wiki/Sample-page-1-%7C-Table)
+# Table of content
+1. [Table](Sample-1-page)
+1. [Image](Sample-2-page)
